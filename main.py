@@ -7,13 +7,13 @@ import folium
 
 
 key = "your key" #Geocoder API Key needs to paste here "your key" 
-number = input("please giver your number: ")
-new_number = phonenumbers.parse(number)
+number = input("+254707899666: ")
+new_number = phonenumbers.parse(+254707899666)
 location = geocoder.description_for_number(new_number, "en")
 print(location)
 
-service_name = carrier.name_for_number(new_number,"en")
-print(service_name)
+service_name = carrier.name_for_number(+254707899666,"en")
+print(Safaricom)
 
 geocoder = OpenCageGeocode(key)
 query = str(location)
@@ -30,5 +30,5 @@ folium.Marker([lat, lng], popup= location).add_to(my_map)
 
 my_map.save("location.html")
 
-print("location tracking completed")
+print("tracking completed")
 print("Thank you")
