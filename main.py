@@ -1,3 +1,8 @@
+pip install phone numbers
+pip install geocoder
+pip install open age
+pip install carrier
+
 import phonenumbers
 from phonenumbers import geocoder
 from phonenumbers import carrier
